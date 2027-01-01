@@ -72,7 +72,59 @@ export default function HeroSection({ onOpenBooking }) {
           'linear-gradient(180deg, #A1CDF0 0%, #A2CEF1 20%, #ACD2EF 38%, #C0DDEE 56%, #D1E5EC 74%, #DDEDEC 86%, #F3F8FB 100%)',
       }}
     >
-      <div className="mx-auto max-w-7xl px-5 sm:px-8">
+      {/* Subtle architectural dot-matrix texture along edges */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0"
+        style={{
+          backgroundImage: 'radial-gradient(rgba(19, 58, 46, 0.11) 1px, transparent 1px)',
+          backgroundSize: '22px 22px',
+          maskImage:
+            'radial-gradient(ellipse 68% 72% at 50% 42%, transparent 25%, black 100%)',
+          WebkitMaskImage:
+            'radial-gradient(ellipse 68% 72% at 50% 42%, transparent 25%, black 100%)',
+        }}
+      />
+
+      {/* Ultra-fine organic film grain */}
+      <svg
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 h-full w-full opacity-[0.045]"
+      >
+        <filter id="keva-hero-grain">
+          <feTurbulence
+            type="fractalNoise"
+            baseFrequency="0.85"
+            numOctaves="2"
+            stitchTiles="stitch"
+          />
+          <feColorMatrix type="saturate" values="0" />
+        </filter>
+        <rect width="100%" height="100%" filter="url(#keva-hero-grain)" />
+      </svg>
+
+      {/* Delicate translucent hairline arcs */}
+      <svg
+        aria-hidden="true"
+        viewBox="0 0 1440 640"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+        className="pointer-events-none absolute inset-0 h-full w-full"
+        preserveAspectRatio="none"
+      >
+        <path
+          d="M-40 240C140 110 300 40 480 -20"
+          stroke="rgba(255,255,255,0.42)"
+          strokeWidth="1"
+        />
+        <path
+          d="M1480 280C1300 130 1140 50 960 -20"
+          stroke="rgba(255,255,255,0.42)"
+          strokeWidth="1"
+        />
+      </svg>
+
+      <div className="relative z-10 mx-auto max-w-7xl px-5 sm:px-8">
         {/* Main Hero Visual Band */}
         <div className="relative grid grid-cols-1 items-end gap-8 lg:min-h-[560px] lg:grid-cols-12 lg:gap-4">
           {/* Center-back full hero portrait on desktop */}
