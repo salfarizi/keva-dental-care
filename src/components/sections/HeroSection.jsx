@@ -65,7 +65,7 @@ export default function HeroSection({ onOpenBooking }) {
   return (
     <section
       id="beranda"
-      className="relative overflow-hidden pt-24 sm:pt-28"
+      className="relative overflow-hidden pt-28 sm:pt-32"
       style={{
         background:
           'linear-gradient(180deg, #A1CDF0 0%, #A2CEF1 20%, #ACD2EF 38%, #C0DDEE 56%, #D1E5EC 74%, #DDEDEC 86%, #F3F8FB 100%)',
@@ -75,7 +75,7 @@ export default function HeroSection({ onOpenBooking }) {
         {/* Main Hero Visual Band */}
         <div className="relative grid grid-cols-1 items-end gap-8 lg:min-h-[560px] lg:grid-cols-12 lg:gap-4">
           {/* Center-back full hero portrait on desktop */}
-          <div className="pointer-events-none relative order-2 mx-auto w-full max-w-xl lg:absolute lg:inset-x-0 lg:bottom-0 lg:top-[56px] lg:order-none lg:flex lg:max-w-none lg:items-end lg:justify-center">
+          <div className="pointer-events-none relative order-2 mx-auto w-full max-w-xl lg:absolute lg:inset-x-0 lg:bottom-0 lg:top-[68px] lg:order-none lg:flex lg:max-w-none lg:items-end lg:justify-center">
             <img
               src={HERO_DATA.image}
               alt={HERO_DATA.imageAlt}
