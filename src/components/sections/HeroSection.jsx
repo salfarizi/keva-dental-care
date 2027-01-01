@@ -10,6 +10,7 @@ import {
   Sun,
 } from 'lucide-react';
 import { CLINIC_INFO, HERO_DATA } from '../../data/clinicData';
+import AnimatedCounter from '../ui/AnimatedCounter';
 
 const STRONG_EASE_OUT = [0.23, 1, 0.32, 1];
 
@@ -118,7 +119,47 @@ export default function HeroSection({ onOpenBooking }) {
               </svg>
             </h1>
 
-            <div className="mt-8 sm:ml-14 lg:mt-10 lg:ml-24">
+            <div className="mt-7 flex flex-wrap items-center gap-6 sm:gap-8 lg:mt-8">
+              <div className="space-y-3.5">
+                <a
+                  href={CLINIC_INFO.mapsUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-full text-sm font-medium text-keva-deep/85 transition-colors duration-200 hover:text-keva-deep focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-keva-blue focus-visible:ring-offset-2 focus-visible:ring-offset-[#C0DDEE]"
+                >
+                  <MapPin className="h-4 w-4 text-keva-blue" aria-hidden="true" />
+                  <span>Cibaduyut, Bandung</span>
+                </a>
+
+                <div className="flex items-center gap-3">
+                  <div className="flex items-center -space-x-2">
+                    {HERO_DATA.avatars.map((avatar) => (
+                      <span
+                        key={avatar.initials}
+                        className={`flex h-8 w-8 items-center justify-center rounded-full border-2 border-white font-heading text-[10px] font-bold text-white shadow-sm ${avatar.bg}`}
+                        aria-hidden="true"
+                      >
+                        {avatar.initials}
+                      </span>
+                    ))}
+                  </div>
+                  <div>
+                    <div className="flex items-center gap-1" aria-label="Rating 5 dari 5 bintang">
+                      <Star
+                        className="h-3.5 w-3.5 fill-keva-yellow text-keva-yellow"
+                        aria-hidden="true"
+                      />
+                      <span className="font-heading text-sm font-bold leading-none tabular-nums text-keva-deep">
+                        <AnimatedCounter value={CLINIC_INFO.rating} decimals={1} />
+                      </span>
+                    </div>
+                    <p className="mt-0.5 text-xs font-medium text-keva-deep/75">
+                      <AnimatedCounter value={CLINIC_INFO.reviewCount} suffix="+" /> ulasan Google
+                    </p>
+                  </div>
+                </div>
+              </div>
+
               <StampButton onClick={() => onOpenBooking('Konsultasi Umum')} />
             </div>
           </motion.div>
