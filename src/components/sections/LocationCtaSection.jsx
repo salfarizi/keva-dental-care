@@ -9,7 +9,7 @@ export default function LocationCtaSection({ onOpenBooking }) {
   const prefersReduced = useReducedMotion();
 
   return (
-    <section id="lokasi" className="bg-keva-surface py-20 sm:py-24 lg:py-28">
+    <section id="lokasi" className="bg-keva-surface py-14 sm:py-20 lg:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={prefersReduced ? { opacity: 1 } : { opacity: 0, y: 20 }}
@@ -20,7 +20,7 @@ export default function LocationCtaSection({ onOpenBooking }) {
         >
           <div className="grid grid-cols-1 lg:grid-cols-12">
             {/* Left: Clinic info & CTAs */}
-            <div className="p-7 sm:p-10 lg:col-span-6 lg:p-12">
+            <div className="p-5 sm:p-10 lg:col-span-6 lg:p-12">
               <p className="font-heading text-xs font-semibold uppercase tracking-wider text-keva-blue">
                 Lokasi & Jadwal
               </p>
@@ -92,7 +92,7 @@ export default function LocationCtaSection({ onOpenBooking }) {
                 </li>
               </ul>
 
-              <div className="mt-8 flex flex-wrap items-center gap-3">
+              <div className="mt-8 flex flex-col items-stretch gap-3 sm:flex-row sm:flex-wrap sm:items-center">
                 <Button
                   variant="primary"
                   size="md"
@@ -123,13 +123,13 @@ export default function LocationCtaSection({ onOpenBooking }) {
             </div>
 
             {/* Right: Google Maps embed */}
-            <div className="min-h-[340px] bg-keva-surface lg:col-span-6 lg:min-h-full">
+            <div className="min-h-[280px] bg-keva-surface sm:min-h-[340px] lg:col-span-6 lg:min-h-full">
               <iframe
                 title="Peta Lokasi KEVA Dental Care Jl. Cibaduyut No. 188, Bandung"
                 src={CLINIC_INFO.mapsEmbedUrl}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                className="h-full min-h-[340px] w-full border-0 lg:min-h-[500px]"
+                className="h-full min-h-[280px] w-full border-0 sm:min-h-[340px] lg:min-h-[500px]"
               />
             </div>
           </div>

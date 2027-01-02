@@ -7,7 +7,7 @@ export default function Footer({ onNavigate, onOpenBooking }) {
     'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-keva-mint focus-visible:ring-offset-2 focus-visible:ring-offset-keva-deep';
 
   return (
-    <footer className="bg-keva-canvas px-4 pb-6 pt-6 sm:px-6 sm:pb-8">
+    <footer className="bg-keva-canvas px-4 pb-20 pt-6 sm:px-6 sm:pb-8">
       <div className="relative mx-auto max-w-7xl overflow-hidden rounded-[2rem] bg-keva-deep text-white shadow-xl shadow-keva-deep/10 sm:rounded-[2.5rem]">
         {/* Top Editorial CTA Band */}
         <div className="relative z-10 flex flex-col justify-between gap-8 px-6 pb-10 pt-10 sm:px-10 sm:pt-14 lg:flex-row lg:items-end lg:px-14">

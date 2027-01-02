@@ -110,14 +110,14 @@ export default function BookingModal({ isOpen, onClose, defaultService = '' }) {
 
           {/* Dialog */}
           <motion.div
-            className="relative z-10 w-full max-w-lg overflow-hidden rounded-3xl bg-white shadow-2xl"
+            className="relative z-10 max-h-[90dvh] w-full max-w-lg overflow-y-auto rounded-3xl bg-white shadow-2xl"
             initial={prefersReduced ? { opacity: 0 } : { opacity: 0, scale: 0.95, y: 12 }}
             animate={prefersReduced ? { opacity: 1 } : { opacity: 1, scale: 1, y: 0 }}
             exit={prefersReduced ? { opacity: 0 } : { opacity: 0, scale: 0.96, y: 8 }}
             transition={{ duration: 0.26, ease: STRONG_EASE_OUT }}
           >
             {/* Header */}
-            <div className="bg-gradient-to-r from-keva-deep to-keva-deep-grad px-6 py-5 text-white sm:px-7">
+            <div className="bg-gradient-to-r from-keva-deep to-keva-deep-grad px-5 py-4 text-white sm:px-7 sm:py-5">
               <div className="flex items-start justify-between gap-4">
                 <div>
                   <span className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3 py-1 text-xs font-medium text-keva-yellow">
@@ -146,7 +146,7 @@ export default function BookingModal({ isOpen, onClose, defaultService = '' }) {
             </div>
 
             {/* Form */}
-            <form onSubmit={handleSubmit} className="space-y-4 px-6 py-6 sm:px-7" noValidate>
+            <form onSubmit={handleSubmit} className="space-y-4 px-5 py-5 sm:px-7 sm:py-6" noValidate>
               <div>
                 <label
                   htmlFor="booking-name"

@@ -66,7 +66,7 @@ export default function HeroSection({ onOpenBooking }) {
   return (
     <section
       id="beranda"
-      className="relative overflow-hidden pt-28 sm:pt-32"
+      className="relative overflow-hidden pb-8 pt-28 sm:pb-10 sm:pt-32 lg:pb-12"
       style={{
         background:
           'linear-gradient(180deg, #A1CDF0 0%, #A2CEF1 20%, #ACD2EF 38%, #C0DDEE 56%, #D1E5EC 74%, #DDEDEC 86%, #F3F8FB 100%)',
@@ -171,7 +171,7 @@ export default function HeroSection({ onOpenBooking }) {
               </svg>
             </h1>
 
-            <div className="mt-7 flex flex-wrap items-center gap-6 sm:gap-8 lg:mt-8">
+            <div className="mt-7 flex w-full flex-wrap items-center justify-between gap-5 sm:w-auto sm:justify-start sm:gap-8 lg:mt-8">
               <div className="space-y-3.5">
                 <a
                   href={CLINIC_INFO.mapsUrl}
@@ -224,9 +224,9 @@ export default function HeroSection({ onOpenBooking }) {
             initial={prefersReduced ? { opacity: 1 } : { opacity: 0, y: 18 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.1, ease: STRONG_EASE_OUT }}
-            className="relative z-10 order-3 flex flex-col items-start gap-6 pb-4 lg:col-span-4 lg:items-end lg:pb-16 lg:text-left"
+            className="relative z-10 order-3 flex flex-col items-start gap-6 pb-2 md:flex-row md:items-center md:justify-between md:gap-6 lg:col-span-4 lg:flex-col lg:items-end lg:justify-start lg:pb-16 lg:text-left"
           >
-            <div className="w-full max-w-[230px] -rotate-2 rounded-2xl border border-white/80 bg-white/75 p-4 shadow-lg shadow-keva-blue/10 backdrop-blur-md">
+            <div className="w-full max-w-[230px] -rotate-2 rounded-2xl border border-white/80 bg-white/75 p-4 shadow-lg shadow-keva-blue/10 backdrop-blur-md md:rotate-0 lg:-rotate-2">
               <div className="flex items-center gap-3">
                 <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-keva-sky-soft text-keva-blue">
                   <Stethoscope className="h-5 w-5" aria-hidden="true" />
@@ -282,7 +282,7 @@ export default function HeroSection({ onOpenBooking }) {
           initial={prefersReduced ? { opacity: 1 } : { opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.18, ease: STRONG_EASE_OUT }}
-          className="relative z-20 -mt-6 rounded-3xl border border-white bg-white/95 p-4 shadow-xl shadow-keva-deep/[0.06] backdrop-blur-md sm:p-5"
+          className="relative z-20 mt-4 rounded-3xl border border-white bg-white/95 p-4 shadow-xl shadow-keva-deep/[0.06] backdrop-blur-md sm:p-5 lg:-mt-6"
         >
           <div className="grid grid-cols-1 items-center gap-5 lg:grid-cols-12">
             {/* Left half: 3 quick services */}
@@ -296,10 +296,10 @@ export default function HeroSection({ onOpenBooking }) {
                     onClick={() => onOpenBooking(item.serviceValue)}
                     className="group flex flex-col items-center gap-2 rounded-2xl px-2 py-2.5 text-center transition-colors duration-200 hover:bg-keva-canvas focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-keva-blue"
                   >
-                    <span className="flex h-12 w-12 items-center justify-center rounded-full bg-keva-sky-soft text-keva-blue transition-[background-color,color,transform] duration-200 group-hover:scale-105 group-hover:bg-keva-blue group-hover:text-white">
+                    <span className="flex h-10 w-10 items-center justify-center rounded-full bg-keva-sky-soft text-keva-blue transition-[background-color,color,transform] duration-200 group-hover:scale-105 group-hover:bg-keva-blue group-hover:text-white sm:h-12 sm:w-12">
                       <Icon className="h-5 w-5" aria-hidden="true" />
                     </span>
-                    <span className="text-xs font-medium leading-tight text-keva-deep/85 sm:text-sm">
+                    <span className="text-[11px] font-medium leading-tight text-keva-deep/85 sm:text-sm">
                       {item.label}
                     </span>
                   </button>

@@ -66,7 +66,7 @@ export default function BookingBannerSection() {
   return (
     <section
       id="booking"
-      className="bg-gradient-to-b from-keva-canvas via-keva-sky-soft/70 to-white py-20 sm:py-24"
+      className="bg-gradient-to-b from-keva-canvas via-keva-sky-soft/70 to-white py-14 sm:py-20 lg:py-24"
     >
       <div className="mx-auto max-w-6xl px-5 sm:px-8">
         <motion.div
@@ -85,7 +85,7 @@ export default function BookingBannerSection() {
                 width={864}
                 height={1152}
                 loading="lazy"
-                className="h-[320px] w-full object-cover object-top lg:h-full lg:min-h-[520px]"
+                className="h-[240px] w-full object-cover object-top sm:h-[300px] lg:h-full lg:min-h-[520px]"
               />
               <div
                 aria-hidden="true"
@@ -98,7 +98,7 @@ export default function BookingBannerSection() {
             </div>
 
             {/* Right: Inline Booking Form */}
-            <div className="p-7 sm:p-10 lg:col-span-7 lg:p-12">
+            <div className="p-5 sm:p-10 lg:col-span-7 lg:p-12">
               <h2 className="text-3xl font-semibold leading-tight tracking-tight text-keva-deep sm:text-4xl">
                 {BOOKING_SECTION_DATA.headline}
               </h2>

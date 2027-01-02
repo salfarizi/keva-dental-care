@@ -21,7 +21,7 @@ export default function ServicesSection({ onOpenBooking }) {
   const handleNext = () => setStartIndex((prev) => (prev + 1) % total);
 
   return (
-    <section id="layanan" className="bg-white py-20 sm:py-24 lg:py-28">
+    <section id="layanan" className="bg-white py-16 sm:py-24 lg:py-28">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         {/* Top header row */}
         <motion.div
@@ -97,13 +97,13 @@ export default function ServicesSection({ onOpenBooking }) {
                       width={1200}
                       height={900}
                       loading="lazy"
-                      className="aspect-[4/3.6] w-full object-cover transition-transform duration-500 ease-[cubic-bezier(0.23,1,0.32,1)] group-hover:scale-[1.04]"
+                      className="aspect-[4/3] w-full object-cover transition-transform duration-500 ease-[cubic-bezier(0.23,1,0.32,1)] group-hover:scale-[1.04] sm:aspect-[4/3.4]"
                     />
                     <div
                       aria-hidden="true"
                       className="pointer-events-none absolute inset-0 bg-gradient-to-t from-keva-deep-dark/85 via-keva-deep-dark/30 to-transparent"
                     />
-                    <div className="absolute inset-x-0 bottom-0 p-6 sm:p-7">
+                    <div className="absolute inset-x-0 bottom-0 p-5 sm:p-7">
                       <h3 className="font-heading text-xl font-semibold leading-snug text-white sm:text-2xl">
                         {service.title}
                       </h3>

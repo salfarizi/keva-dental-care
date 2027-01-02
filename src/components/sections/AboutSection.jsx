@@ -9,7 +9,7 @@ export default function AboutSection() {
   const prefersReduced = useReducedMotion();
 
   return (
-    <section id="tentang" className="bg-keva-canvas py-20 sm:py-24 lg:py-28">
+    <section id="tentang" className="bg-keva-canvas py-14 sm:py-20 lg:py-28">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12 lg:gap-16">
           {/* Left: Photo + floating social proof card */}
@@ -32,7 +32,7 @@ export default function AboutSection() {
             </div>
 
             {/* Floating white rating card at bottom-right */}
-            <div className="relative z-10 -mt-10 ml-auto mr-3 max-w-[270px] rounded-2xl border border-gray-100 bg-white p-4 shadow-xl shadow-keva-deep/10 sm:mr-6">
+            <div className="relative z-10 mx-3 -mt-8 rounded-2xl border border-gray-100 bg-white p-4 shadow-xl shadow-keva-deep/10 sm:mx-0 sm:-mt-10 sm:ml-auto sm:mr-6 sm:max-w-[270px]">
               <div className="flex items-center justify-between gap-2">
                 <div className="flex items-center -space-x-2">
                   {HERO_DATA.avatars.map((avatar) => (

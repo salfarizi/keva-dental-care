@@ -17,7 +17,7 @@ export default function TestimonialsSection() {
   const handleNext = () => setIndex((prev) => (prev + 1) % total);
 
   return (
-    <section id="testimoni" className="bg-keva-canvas py-24 sm:py-28 lg:py-32">
+    <section id="testimoni" className="bg-keva-canvas py-16 sm:py-24 lg:py-32">
       <div className="mx-auto max-w-5xl px-5 text-center sm:px-8">
         <p className="text-sm font-medium text-keva-deep/75">{TESTIMONIALS_DATA.label}</p>
 
@@ -45,7 +45,7 @@ export default function TestimonialsSection() {
               exit={prefersReduced ? { opacity: 0 } : { opacity: 0, y: -10 }}
               transition={{ duration: 0.28, ease: STRONG_EASE_OUT }}
             >
-              <blockquote className="mx-auto max-w-4xl font-heading text-2xl font-medium leading-[1.28] tracking-tight text-keva-deep sm:text-4xl lg:text-[2.6rem]">
+              <blockquote className="mx-auto max-w-4xl font-heading text-xl font-medium leading-[1.3] tracking-tight text-keva-deep sm:text-3xl lg:text-[2.6rem]">
                 “{active.quote}”
               </blockquote>
 
@@ -68,7 +68,7 @@ export default function TestimonialsSection() {
         </div>
 
         {/* Minimal pagination controls */}
-        <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
+        <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
           <div className="flex items-center gap-2.5">
             <button
               type="button"
